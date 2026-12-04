@@ -15,19 +15,19 @@ MonoBehaviour:
   displayName: Poison Tower
   prefab: {fileID: 9215399825038353361, guid: 3f5f8d9f99bc7b94c83087d4c089d07e, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 500
+  cost: 600
   sellValue: 75
-  range: 5
-  fireRate: 3
-  damage: 20
+  range: 10
+  fireRate: 1
+  damage: 5
   projectileSpeed: 8
-  targetMode: 0
+  targetMode: 3
   effectType: 2
   slowMultiplier: 0.1
   slowDuration: 2
-  poisonDamagePerTick: 2
-  poisonDuration: 10
-  poisonTickRate: 3
+  poisonDamagePerTick: 10
+  poisonDuration: 15
+  poisonTickRate: 0.5
   splashRadius: 1.5
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
@@ -39,17 +39,17 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Level 2
-    upgradeCost: 100
-    damageBonus: 8
-    rangeBonus: 0.3
-    fireRateBonus: 0.3
+    upgradeCost: 1000
+    damageBonus: 5
+    rangeBonus: 1.5
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 1
-    poisonDurationBonus: 1
-    poisonTickRateMultiplier: 0.3
+    poisonDurationBonus: 5
+    poisonTickRateMultiplier: 1.5
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0

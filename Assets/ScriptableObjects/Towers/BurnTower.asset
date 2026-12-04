@@ -15,13 +15,13 @@ MonoBehaviour:
   displayName: Burn Tower
   prefab: {fileID: 9215399825038353361, guid: c8341e1a48cc95740bdaeeda9d6509b4, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 750
+  cost: 500
   sellValue: 75
   range: 5
-  fireRate: 50
+  fireRate: 1
   damage: 10
-  projectileSpeed: 5
-  targetMode: 0
+  projectileSpeed: 8
+  targetMode: 1
   effectType: 5
   slowMultiplier: 0.1
   slowDuration: 2
@@ -32,17 +32,17 @@ MonoBehaviour:
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
   stunDuration: 1
-  burnDamagePerTick: 7
-  burnDuration: 2
-  burnTickRate: 0.5
+  burnDamagePerTick: 10
+  burnDuration: 3
+  burnTickRate: 1.5
   resourceGain: 5
   resourceInterval: 5
   upgradeLevels:
   - levelName: Level 2
     upgradeCost: 100
-    damageBonus: 0
-    rangeBonus: 0.3
-    fireRateBonus: 0.3
+    damageBonus: 10
+    rangeBonus: 2.5
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
@@ -51,8 +51,8 @@ MonoBehaviour:
     poisonDurationBonus: 0
     poisonTickRateMultiplier: 1
     stunDurationBonus: 0
-    burnDamagePerTickBonus: 1
-    burnDurationBonus: 1
-    burnTickRateMultiplier: 0.1
+    burnDamagePerTickBonus: 5
+    burnDurationBonus: 2
+    burnTickRateMultiplier: 0.5
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
