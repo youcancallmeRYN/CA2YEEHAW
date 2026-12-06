@@ -15,12 +15,12 @@ MonoBehaviour:
   displayName: Burn Tower
   prefab: {fileID: 9215399825038353361, guid: c8341e1a48cc95740bdaeeda9d6509b4, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 500
+  cost: 600
   sellValue: 75
-  range: 5
+  range: 6
   fireRate: 1
   damage: 10
-  projectileSpeed: 8
+  projectileSpeed: 12
   targetMode: 1
   effectType: 5
   slowMultiplier: 0.1
@@ -35,13 +35,49 @@ MonoBehaviour:
   burnDamagePerTick: 10
   burnDuration: 3
   burnTickRate: 1.5
-  resourceGain: 5
-  resourceInterval: 5
+  resourceGain: 0
+  resourceInterval: 0
   upgradeLevels:
-  - levelName: Level 2
+  - levelName: Star I
     upgradeCost: 100
     damageBonus: 10
     rangeBonus: 2.5
+    fireRateBonus: 0
+    splashDamageBonus: 0
+    splashRadiusBonus: 0
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 5
+    burnDurationBonus: 2
+    burnTickRateMultiplier: 0.5
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Star II
+    upgradeCost: 2000
+    damageBonus: 5
+    rangeBonus: 1
+    fireRateBonus: 0
+    splashDamageBonus: 0
+    splashRadiusBonus: 0
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 5
+    burnDurationBonus: 2
+    burnTickRateMultiplier: 0.5
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Star III
+    upgradeCost: 3000
+    damageBonus: 5
+    rangeBonus: 1
     fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0

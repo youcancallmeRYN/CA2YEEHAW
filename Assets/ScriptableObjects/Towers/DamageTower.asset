@@ -17,10 +17,10 @@ MonoBehaviour:
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
   cost: 500
   sellValue: 75
-  range: 7
-  fireRate: 3
-  damage: 20
-  projectileSpeed: 25
+  range: 6
+  fireRate: 4
+  damage: 25
+  projectileSpeed: 24
   targetMode: 0
   effectType: 0
   slowMultiplier: 0.1
@@ -38,11 +38,47 @@ MonoBehaviour:
   resourceGain: 5
   resourceInterval: 5
   upgradeLevels:
-  - levelName: Level 2
-    upgradeCost: 750
+  - levelName: Star I
+    upgradeCost: 1000
     damageBonus: 5
-    rangeBonus: 1.75
-    fireRateBonus: 1
+    rangeBonus: 1
+    fireRateBonus: 0
+    splashDamageBonus: 0
+    splashRadiusBonus: 0
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 0
+    burnDurationBonus: 0
+    burnTickRateMultiplier: 0
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Star II
+    upgradeCost: 2000
+    damageBonus: 5
+    rangeBonus: 1
+    fireRateBonus: 0
+    splashDamageBonus: 0
+    splashRadiusBonus: 0
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 1
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 0
+    burnDurationBonus: 0
+    burnTickRateMultiplier: 0
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Star III
+    upgradeCost: 3000
+    damageBonus: 5
+    rangeBonus: 1
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0

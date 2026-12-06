@@ -15,6 +15,6 @@ MonoBehaviour:
   displayName: Enemy3
   prefab: {fileID: 4713701041789463997, guid: 207f32f110265ac4e9f483367b2eedbf, type: 3}
   maxHealth: 400
-  moveSpeed: 8
-  reward: 60
+  moveSpeed: 6
+  reward: 30
   livesDamage: 1
