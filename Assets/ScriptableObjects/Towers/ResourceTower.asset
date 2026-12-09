@@ -55,7 +55,7 @@ MonoBehaviour:
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 50
-    resourceIntervalMultiplier: 2
+    resourceIntervalMultiplier: 1
   - levelName: Star II
     upgradeCost: 4500
     damageBonus: 0
@@ -73,7 +73,7 @@ MonoBehaviour:
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 50
-    resourceIntervalMultiplier: 2
+    resourceIntervalMultiplier: 1
   - levelName: Star III
     upgradeCost: 13500
     damageBonus: 0
@@ -91,4 +91,4 @@ MonoBehaviour:
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 100
-    resourceIntervalMultiplier: 2
+    resourceIntervalMultiplier: 1

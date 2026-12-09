@@ -39,9 +39,9 @@ MonoBehaviour:
   resourceInterval: 0
   upgradeLevels:
   - levelName: Star I
-    upgradeCost: 100
-    damageBonus: 10
-    rangeBonus: 2.5
+    upgradeCost: 600
+    damageBonus: 5
+    rangeBonus: 1
     fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
@@ -52,7 +52,7 @@ MonoBehaviour:
     poisonTickRateMultiplier: 1
     stunDurationBonus: 0
     burnDamagePerTickBonus: 5
-    burnDurationBonus: 2
+    burnDurationBonus: 1
     burnTickRateMultiplier: 0.5
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
@@ -70,7 +70,7 @@ MonoBehaviour:
     poisonTickRateMultiplier: 1
     stunDurationBonus: 0
     burnDamagePerTickBonus: 5
-    burnDurationBonus: 2
+    burnDurationBonus: 1
     burnTickRateMultiplier: 0.5
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
@@ -88,7 +88,7 @@ MonoBehaviour:
     poisonTickRateMultiplier: 1
     stunDurationBonus: 0
     burnDamagePerTickBonus: 5
-    burnDurationBonus: 2
+    burnDurationBonus: 1
     burnTickRateMultiplier: 0.5
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0

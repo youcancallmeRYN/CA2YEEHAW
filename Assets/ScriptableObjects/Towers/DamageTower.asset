@@ -39,8 +39,8 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Star I
-    upgradeCost: 1000
-    damageBonus: 5
+    upgradeCost: 500
+    damageBonus: 10
     rangeBonus: 1
     fireRateBonus: 0
     splashDamageBonus: 0
@@ -76,7 +76,7 @@ MonoBehaviour:
     resourceIntervalMultiplier: 0
   - levelName: Star III
     upgradeCost: 3000
-    damageBonus: 5
+    damageBonus: 0
     rangeBonus: 1
     fireRateBonus: 0
     splashDamageBonus: 0

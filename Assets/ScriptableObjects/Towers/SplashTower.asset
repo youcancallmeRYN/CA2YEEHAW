@@ -60,7 +60,7 @@ MonoBehaviour:
     upgradeCost: 2000
     damageBonus: 10
     rangeBonus: 1
-    fireRateBonus: 0
+    fireRateBonus: 1
     splashDamageBonus: 10
     splashRadiusBonus: 1
     slowMultiplierBonus: 0
@@ -78,9 +78,9 @@ MonoBehaviour:
     upgradeCost: 3000
     damageBonus: 10
     rangeBonus: 1
-    fireRateBonus: 0
+    fireRateBonus: 1
     splashDamageBonus: 10
-    splashRadiusBonus: 1.5
+    splashRadiusBonus: 2.25
     slowMultiplierBonus: 0
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0

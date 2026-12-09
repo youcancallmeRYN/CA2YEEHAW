@@ -23,7 +23,7 @@ MonoBehaviour:
   projectileSpeed: 12
   targetMode: 0
   effectType: 1
-  slowMultiplier: 0.5
+  slowMultiplier: 0.6
   slowDuration: 2
   poisonDamagePerTick: 2
   poisonDuration: 4
@@ -39,13 +39,13 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Star I
-    upgradeCost: 1000
+    upgradeCost: 600
     damageBonus: 0
     rangeBonus: 1
     fireRateBonus: 1
     splashDamageBonus: 0
     splashRadiusBonus: 0
-    slowMultiplierBonus: 0
+    slowMultiplierBonus: -0.1
     slowDurationBonus: 1
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
@@ -63,7 +63,7 @@ MonoBehaviour:
     fireRateBonus: 1
     splashDamageBonus: 0
     splashRadiusBonus: 0
-    slowMultiplierBonus: 0
+    slowMultiplierBonus: -0.1
     slowDurationBonus: 1
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
@@ -81,7 +81,7 @@ MonoBehaviour:
     fireRateBonus: 1
     splashDamageBonus: 0
     splashRadiusBonus: 0
-    slowMultiplierBonus: 0
+    slowMultiplierBonus: -0.1
     slowDurationBonus: 1
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
